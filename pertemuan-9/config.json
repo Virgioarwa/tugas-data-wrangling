@@ -1,10 +1,33 @@
 {
   "versi": "1.0.0",
-  "dir_mentah": "data/mentah",
-  "dir_bersih": "data/bersih",
+  "dir_mentah": "data",
+  "dir_bersih": "hasil",
+  "url_mentah": "https://raw.githubusercontent.com/Virgioarwa/tugas-data-wrangling/main/pertemuan-9/data/",
+  "berkas_sumber": {
+    "transaksi": "data_transaksi_mentah_2025.csv",
+    "pelanggan": "data_pelanggan_2025.csv",
+    "produk": "data_produk_2025.csv",
+    "karantina": "data_karantina.csv"
+  },
+  "berkas_hasil": {
+    "penjualan_terintegrasi": "penjualan_terintegrasi.csv",
+    "belanja_per_pelanggan": "belanja_per_pelanggan_2025.csv",
+    "penjualan_per_cabang_kategori": "penjualan_per_cabang_kategori.csv"
+  },
   "peta_bayar": {
     "TUNAI": "Tunai",
     "QRIS": "QRIS",
     "TRANSFER": "Transfer"
-  }
+  },
+  "peta_cabang": {
+    "TGL": "Tegal",
+    "SLW": "Slawi",
+    "BRB": "Brebes",
+    "ONL": "Online"
+  },
+  "ambang_segmen": {
+    "Utama": 500000,
+    "Reguler": 200000
+  },
+  "tahun": 2025
 }
