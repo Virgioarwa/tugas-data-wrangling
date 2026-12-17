@@ -1,0 +1,10 @@
+{
+  "versi": "1.0.0",
+  "dir_mentah": "data/mentah",
+  "dir_bersih": "data/bersih",
+  "peta_bayar": {
+    "TUNAI": "Tunai",
+    "QRIS": "QRIS",
+    "TRANSFER": "Transfer"
+  }
+}
